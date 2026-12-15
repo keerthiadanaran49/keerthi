@@ -1,0 +1,10 @@
+let city="Delhi";
+console.log(city);
+let graduationYear="2027";
+console.log(graduationYear);
+let isHosteller=true;
+console.log(isHosteller);
+let cgpa="8.5";
+console.log(cgpa);
+let student={course:"BSc", collegeName:"Govt college"};
+console.log(student);

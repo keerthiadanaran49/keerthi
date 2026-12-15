@@ -1,0 +1,10 @@
+let 123name="Ravi";
+console.log(123name);
+let $amount="2000";
+console.log($amount);
+let var="keyword";
+console.log(var);
+let is-Eligible=true;
+console.log(is-Eligible);
+let homeTown="Chennai";
+console.log(homeTown);
